@@ -3,4 +3,6 @@
 run/
 build/
 .gradle/
-
+kls_database.db
+.kotlin/
+.DS_Store
