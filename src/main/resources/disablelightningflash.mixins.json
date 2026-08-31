@@ -1,9 +1,14 @@
 {
+  "required": true,
+  "minVersion": "0.8",
   "package": "dev.kathund.disablelightningflash.mixin",
-  "refmap": "mixins.${modid}.refmap.json",
-  "minVersion": "0.7",
   "compatibilityLevel": "JAVA_8",
+  "mixins": [
+  ],
   "client": [
     "WorldMixin"
-  ]
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
 }

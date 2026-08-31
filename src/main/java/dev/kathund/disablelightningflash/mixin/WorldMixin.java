@@ -10,10 +10,10 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(World.class)
 public class WorldMixin {
   @Shadow
-  private int lastLightningBolt;
+  private int lightningCooldown;
 
-  @Inject(method = "setLastLightningBolt", at = @At("TAIL"))
-  private void onSetLastLightningBolt(int lastLightningBoltIn, CallbackInfo ci) {
-    this.lastLightningBolt = 0;
+  @Inject(method = "setLightningCooldown", at = @At("TAIL"))
+  private void onSetLightningCooldown(int lightningCooldown, CallbackInfo ci) {
+    this.lightningCooldown = 0;
   }
 }
